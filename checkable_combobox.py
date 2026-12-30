@@ -65,6 +65,7 @@ class CheckableComboBox(QComboBox):
         self._viewport.installEventFilter(self)
 
     def set_placeholder_text(self, text: str) -> None:
+        """Set the text shown when no items are checked."""
         self._line_edit.setPlaceholderText(text)
 
     def handle_item_pressed(self, index: QModelIndex) -> None:
