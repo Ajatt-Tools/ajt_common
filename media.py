@@ -3,8 +3,8 @@
 
 import re
 
-SOUND_TAG_REGEX = re.compile(r"\[sound:([^\[\]]+?\.[^\[\]]+?)]")
-IMAGE_TAG_REGEX = re.compile(r'<img [^<>]*src="([^"<>\']+)"[^<>]*>')
+SOUND_TAG_REGEX = re.compile(r"\[sound:(?P<fname>[^\[\]]+?\.[^\[\]]+?)]")
+IMAGE_TAG_REGEX = re.compile(r'<img [^<>]*src="(?P<fname>[^"<>\']+)"[^<>]*>')
 
 
 def unquote_filenames(filenames: list[str]) -> list[str]:
